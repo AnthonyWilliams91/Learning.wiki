@@ -1,7 +1,7 @@
 # Resources Page
 ***
 ## Skepsi
-###Bench2Bedside
+### **Bench2Bedside**
 * [B2B Homepage](https://uofuhealth.utah.edu/center-for-medical-innovation/bench-2-bedside/)
 
 ## Deep Learning
