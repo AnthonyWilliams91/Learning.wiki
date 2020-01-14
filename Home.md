@@ -1,9 +1,16 @@
-# Resources Page
-***
-## Skepsi
-### **Bench2Bedside**
-* [B2B Homepage](https://uofuhealth.utah.edu/center-for-medical-innovation/bench-2-bedside/)
+# **Resources Page**
 
-## Deep Learning
-### **Medium Articles**
-* [A Beginner’s Guide to Convolutional Neural Networks](https://medium.com/datadriveninvestor/a-beginners-guide-to-convolutional-neural-networks-49384c75d1a)
+***
+
+## **_Skepsi_**
+* ### Bench2Bedside
+  * [B2B Homepage](https://uofuhealth.utah.edu/center-for-medical-innovation/bench-2-bedside/)
+
+* ### Data
+  * [ISIC 2019](https://challenge2019.isic-archive.com/)
+
+***
+
+## **_Deep Learning_**
+* ### Medium Articles
+  * [A Beginner’s Guide to Convolutional Neural Networks](https://medium.com/datadriveninvestor/a-beginners-guide-to-convolutional-neural-networks-49384c75d1a)
